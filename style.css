@@ -1,0 +1,55 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; }
+body {
+  margin: 0; min-height: 100vh; padding: 32px 16px;
+  display: grid; place-items: center;
+  font-family: Inter, Arial, sans-serif;
+  background: linear-gradient(135deg, #e9eaff, #f8eaff 55%, #e4f4ff);
+  color: #24213b;
+}
+.container {
+  width: min(100%, 680px); padding: 38px;
+  background: rgba(255,255,255,.94); border: 1px solid #fff;
+  border-radius: 24px; box-shadow: 0 18px 55px rgba(55,45,105,.14);
+}
+.eyebrow { color: #7054c7; font-size: 12px; font-weight: 800; letter-spacing: 2px; }
+h1 { margin: 10px 0; font-size: clamp(32px, 7vw, 48px); color: #35266f; }
+.subtitle { margin: 0 0 28px; color: #6d6980; }
+label { display: block; margin-bottom: 9px; font-weight: 700; }
+input {
+  width: 100%; padding: 16px; border: 2px solid #ded9f3;
+  border-radius: 12px; font-size: 17px; outline: none;
+}
+input:focus { border-color: #765bd0; box-shadow: 0 0 0 4px #765bd020; }
+.buttons { display: flex; gap: 10px; margin-top: 14px; }
+button {
+  border: 0; border-radius: 11px; padding: 13px 20px;
+  background: #7054c7; color: white; font-size: 15px; font-weight: 700;
+  cursor: pointer;
+}
+button:hover { filter: brightness(.94); }
+button.secondary { background: #eeeaf9; color: #4d3b8b; }
+.result-card {
+  margin: 24px 0; padding: 18px; border-radius: 14px;
+  background: #f5f2ff; text-align: center;
+}
+.result-card h2 { margin: 0 0 6px; font-size: 21px; }
+.result-card p { margin: 0; color: #716c83; }
+.stack-section h2, .info h2 { color: #403276; font-size: 20px; }
+.hint { color: #716c83; line-height: 1.5; }
+.stack {
+  min-height: 66px; display: flex; align-items: center; justify-content: center;
+  flex-wrap: wrap; gap: 9px; padding: 12px;
+  border: 2px dashed #d9d1f1; border-radius: 13px;
+}
+.stack-item {
+  min-width: 42px; padding: 10px; border-radius: 9px;
+  background: #7054c7; color: white; text-align: center;
+  font-size: 20px; font-weight: 800;
+}
+.empty { color: #938da7; }
+.info { margin-top: 26px; padding: 20px; border-radius: 15px; background: #f8f7fc; }
+.info p { color: #625d74; line-height: 1.65; }
+.examples { display: flex; flex-wrap: wrap; gap: 12px; color: #625d74; font-size: 14px; }
+footer { margin-top: 26px; text-align: center; color: #938da7; font-size: 12px; }
+@media (max-width: 520px) { .container { padding: 25px 19px; } .buttons button { flex: 1; } }

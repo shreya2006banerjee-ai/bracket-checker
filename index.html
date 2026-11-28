@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bracket Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="eyebrow">STACK DATA STRUCTURE PROJECT</div>
+    <h1>Bracket Checker</h1>
+    <p class="subtitle">Check whether your brackets are balanced using a stack.</p>
+
+    <label for="expression">Enter an expression</label>
+    <input id="expression" type="text" placeholder="Try: ({[]})" autocomplete="off">
+    <div class="buttons">
+      <button id="checkBtn">Check brackets</button>
+      <button id="clearBtn" class="secondary">Clear</button>
+    </div>
+
+    <section class="result-card" aria-live="polite">
+      <h2 id="result">Your result will appear here</h2>
+      <p id="detail">Enter an expression and select “Check brackets”.</p>
+    </section>
+
+    <section class="stack-section">
+      <h2>Stack visualization</h2>
+      <p class="hint">Opening brackets are pushed onto the stack. Matching closing brackets pop them off.</p>
+      <div id="stack" class="stack" aria-label="Stack contents">
+        <span class="empty">Stack is empty</span>
+      </div>
+    </section>
+
+    <section class="info">
+      <h2>How it works</h2>
+      <p>A stack follows <strong>LIFO</strong> (Last In, First Out). Each opening bracket is pushed onto the stack. When a closing bracket appears, the top item is checked and popped if it matches.</p>
+      <div class="examples">
+        <span><b>Balanced:</b> ({[]})</span>
+        <span><b>Not balanced:</b> ([)]</span>
+      </div>
+    </section>
+    <footer>Built with HTML, CSS, JavaScript and Stack</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
